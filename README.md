@@ -1,1 +1,1 @@
-# traductor-vip
+# SOLAR TRADUCTOR
